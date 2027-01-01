@@ -1,4 +1,4 @@
-# 🌍 Worldwide Earthquake Events — End-to-End Data Engineering Pipeline on Microsoft Fabric
+# 🌍 Worldwide Earthquake Events - End-to-End Data Engineering Pipeline on Microsoft Fabric
 
 [![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-Data_Engineering-0078D4?logo=microsoft)](https://www.microsoft.com/en-us/microsoft-fabric)
 [![PySpark](https://img.shields.io/badge/PySpark-3.5-E25A1C?logo=apachespark)](https://spark.apache.org/docs/latest/api/python/)
